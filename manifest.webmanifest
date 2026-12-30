@@ -1,0 +1,31 @@
+{
+  "name": "Portal Teknologi Automotif KVAS",
+  "short_name": "Automotif KVAS",
+  "description": "Portal bahan PdP Teknologi Automotif, Kolej Vokasional Alor Setar",
+  "lang": "ms",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#12171a",
+  "theme_color": "#12171a",
+  "icons": [
+    {
+      "src": "ikon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "ikon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "ikon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
